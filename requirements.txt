@@ -1,0 +1,8 @@
+numpy>=1.24
+cryptography>=42.0
+pytest>=8.0
+matplotlib>=3.8
+
+# Optional: post-quantum cryptography (requires liboqs C library)
+# See programming_note.md "liboqs Setup (PQC)" for installation instructions.
+# liboqs-python>=0.14
