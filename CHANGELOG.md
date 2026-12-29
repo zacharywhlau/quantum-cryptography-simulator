@@ -1,5 +1,17 @@
 # Changelog
 
+## [2026-03-16] (update 3)
+
+### Added
+- New course: "Quantum Cryptography and Post-Quantum Cryptology Training" based on Tonex curriculum (`courses/tonex_quantum_cryptography_and_pqc/`).
+- Course README with overview, learning objectives, audience, and module table.
+- Module 1: Introduction to Quantum Cryptography (quantum mechanics, superposition, entanglement, qubits, communication, challenges).
+- Module 2: Quantum Key Distribution (BB84, BBM92, E91, Decoy-State QKD, CV-QKD, practical implementation).
+- Module 3: Post-Quantum Cryptology (lattice, code, hash, multivariate polynomial cryptography, NIST standards).
+- Module 4: Quantum Computing and Cryptographic Implications (Shor's, Grover's, symmetric/public-key impact, strategies).
+- Module 5: Practical Applications (case studies, QKD networks, enterprise migration, cloud security, hands-on exercises).
+- Module 6: Future Trends and Challenges (emerging tech, PQC standardisation, ethics, R&D frontiers).
+
 ## [2026-03-16] (update 2)
 
 ### Added
